@@ -1,4 +1,4 @@
-### PolymorphicAds Android SDKについて
+### PolymorphicAds メディエーションアダプタ for Android について
 
 
 ##### XXXX
